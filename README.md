@@ -1,4 +1,4 @@
-# My Profile — Екран-візитівка (React Native + Expo)
+# My Profile - Екран-візитівка (React Native + Expo)
 
 Домашнє завдання №1 з курсу розробки мобільних застосунків на React Native та Expo (SDK 58).
 
